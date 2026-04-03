@@ -10,4 +10,4 @@ Project praktikum Minggu 3 - Flexbox Mastery.
 - Modern Dark UI Theme
 
 ## 🔗 Live Preview
-[Cek di Expo Snack]()"# Tugasprojectpertemuan3"
+[Cek di Expo Snack](https://tinyurl.com/freddy789)"# Tugasprojectpertemuan3"
